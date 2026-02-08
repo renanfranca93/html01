@@ -1,0 +1,15 @@
+/* Cor de fundo da página */
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilo da DIV */
+.caixa {
+  width: 200px;
+  height: 100px;
+  background-color: white;
+  border: 2px solid black;
+  margin-top: 20px;
+  padding: 10px;
+}
